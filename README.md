@@ -13,7 +13,7 @@
 
 ---
 
-Construyo sistemas web completos — desde la base de datos hasta la interfaz de usuario. Desarrollé el **Sistema de Control Presupuestario institucional de la Universidad Estatal de Bolívar**: un sistema de gestión financiera de escala real, usado por personal administrativo real. Utilizo agentes de IA (Claude Code) para automatizar mi flujo de desarrollo y ser más productivo.
+Construyo sistemas web completos — desde la base de datos hasta la interfaz de usuario. Desarrollé el **Sistema de Control Presupuestario institucional de la Universidad Estatal de Bolívar**: un sistema de gestión financiera de escala real, usado por personal administrativo real, y **GeoEmprende**, el geoportal de emprendimientos rurales del cantón Guaranda para un proyecto de investigación de la misma universidad. Utilizo agentes de IA (Claude Code) para automatizar mi flujo de desarrollo y ser más productivo.
 
 Próximo **Ingeniero en Software** — Universidad Estatal de Bolívar · 2021–2026.
 
@@ -35,6 +35,7 @@ Próximo **Ingeniero en Software** — Universidad Estatal de Bolívar · 2021�
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 
 **Herramientas**
 
@@ -49,6 +50,32 @@ Próximo **Ingeniero en Software** — Universidad Estatal de Bolívar · 2021�
 
 ## Proyectos Destacados
 
+### GeoEmprende — Geoportal de emprendimientos rurales · UEB
+
+> Geoportal del proyecto de investigación de la Universidad Estatal de Bolívar que muestra en un mapa los emprendimientos que transforman materia prima en las parroquias rurales del cantón Guaranda.
+
+![Laravel](https://img.shields.io/badge/Laravel_13-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+
+- Mapa interactivo con filtros por parroquia, tipo de negocio (CIIU), forma de organización, producción y canal de venta
+- Ficha de cada emprendimiento con fotos, productos, calificaciones, anuncios y botón «Cómo llegar» con Google Maps
+- Panel de administración: emprendimientos, propietarios, ubicaciones, catálogos y respaldos de la base de datos
+- Importación masiva desde Excel con vista previa y validación
+- Reportes territoriales, económicos y sociales exportables a PDF y Excel
+- REST API con 20 controladores, 15 modelos Eloquent y autenticación por token (Sanctum)
+- Diseño propio pensado para celular y conexiones lentas de la zona rural
+
+<p align="center">
+  <img src="img/geoemprende-inicio.jpg" width="49%" alt="GeoEmprende - página de inicio"/>
+  <img src="img/geoemprende-geoportal.jpg" width="49%" alt="GeoEmprende - geoportal"/>
+</p>
+
+![Privado](https://img.shields.io/badge/Código-Repositorio_privado-555555?style=for-the-badge&logo=github&logoColor=white)
+
+---
 ### [Sistema de Control Presupuestario — UEB](https://github.com/Jeffs4nchez/Sistema_Control_Presupuestario_UEB_G51_58_Backend)
 
 > Sistema de gestión financiera institucional de escala real para la Universidad Estatal de Bolívar.
